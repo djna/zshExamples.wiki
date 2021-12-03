@@ -60,10 +60,11 @@ and how many defective files were seen.
 The report should then list each location seen and its accumulated total
 
 ```
+Processed 0 files, 0 were bad
 Swindon 150
 Bradford 10
 (etc)
 ```
 
- 
+1. The file branchList.txt contains a list of all branches. Write a one-line command to list all those branches that are not represented in the report you just created.
 
