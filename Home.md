@@ -2,13 +2,13 @@
 
 ## Branch Report Scenario
 
-This is a task that requires you to work with Zsh variables, flow control, functions and the various capabilities for file manipulations. 
+This is a Zsh exercise that requires you to work with variables, flow control, functions and the various capabilities for file manipulation. 
 
-An organisation has a number of branches, and these branches intermittently submit reports to the Head Office. In our contrived example these reports comprise just two comma-separated fields, a location and a count of transactions.
+Our Scenario is that organisation has a number of branches, and these branches intermittently submit reports to the Head Office. In our contrived example these reports comprise just two comma-separated fields, a location and a count of transactions.
 
 `Swindon, 190`
 
-The records are delivered to a designated directory in files named in the pattern <Location>.<Instance>.log, for example
+The records are delivered to a designated directory as files named in the pattern <Location>.<Instance>.log, for example
 
 ```
 Swindon.13.log
@@ -38,7 +38,7 @@ Clone this project and checkout branch FileMonitor. Observe the directory struct
 ```
 
 You will be working with files in the data hierarchy, described in more detail below. 
-The inout directory represents the location to which the branch reports will be delivered for you to process, 
+The input directory represents the location to which the branch reports will be delivered for you to process, 
 you will place your results in the other directories.
 
 The script resetMonitor will clear down the output directories and create a sample set of input data.
