@@ -1,6 +1,6 @@
 # Zsh Exercises
 
-[Text Analysis - Pipelines](Text Analysis)
-[Branch Report - Variables](Branch Report)
+[Text Analysis](Text Analysis)
+[Branch Report](Branch Report)
 
 
