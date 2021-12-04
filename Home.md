@@ -4,6 +4,6 @@ This is a set of exercises exploring Zsh scripting
 
 [Text Analysis - Pipelines](TextAnalysis)
 
-[Branch Report - Variables](BranchReport)
+[Branch Report - Variables](Branch%20Report)
 
 
