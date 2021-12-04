@@ -1,5 +1,7 @@
 # Zsh Exercises
 
+[Branch Report](branch)
+
 ## Branch Report Scenario
 
 This is a Zsh exercise that requires you to work with variables, flow control, functions and the various capabilities for file manipulation. 
