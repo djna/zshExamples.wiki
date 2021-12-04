@@ -1,6 +1,6 @@
 # Zsh Exercises
 
-[Branch Report](branch)
+[Branch Report](BranchReport)
 
 ## Branch Report Scenario
 
