@@ -2,6 +2,8 @@
 
 This is a set of exercises exploring Zsh scripting
 
-[a](BranchReport)
+[Text Analysis - Pipelines](TextAnalysis)
+
+[Branch Report - Variables](BranchReport)
 
 
