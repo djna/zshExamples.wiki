@@ -1,5 +1,5 @@
 
-Exercises exploring Zsh features for composing more complex processing puipelines from simple command line utilities.
+This is an exercise composing a processing pipelines from command line utilities.
 
 # Setup
 
