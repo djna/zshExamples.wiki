@@ -20,7 +20,7 @@ The user launches the application and the system displays a prompt for actions f
 The user enters Add, and the system prompts for a text string of a new diary entry
 
 ```
-    Action Add
+    Action: Add
     Diary Entry Text:
 ```
 
@@ -30,10 +30,10 @@ Where the list is large the system may present a subset of items and a capabilit
 
 ```
     diaryApp actions: List, Add, Quit
-    Action Add
+    Action: Add
     Diary Entry Text: Tidy garden gnomes
     diaryApp actions: List, Add, Quit
-    Action list
+    Action: list
 
         1 Make Cake 
         2 Clean Car 
@@ -60,7 +60,7 @@ The user may add Memo items to any entry and list all the memos for any one item
          Memo for to Paint Front Door  (record created Mon  6 Dec 2021 16:37:03 GMT)
          Memo Text: undercoat
 
-     Action ID  memos 3
+     Action ID:  memos 3
          Memos for Paint Front Door  (record created Mon  6 Dec 2021 16:37:03 GMT Paint Front Door )
          sanded and filled
          undercoat
