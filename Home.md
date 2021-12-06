@@ -6,6 +6,6 @@ This is a set of exercises exploring Zsh scripting
 
 [Branch Report - Variables](Branch%20Report)
 
-[Diary - File Manipulation](Todo%20List)
+[Diary - File Manipulation](Diary)
 
 
