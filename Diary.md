@@ -4,7 +4,7 @@ Implementing this will require you to combine Zsh variables, functions and contr
 
 # Specification
 
-The objective is to allow the user to maintain a list of tasks or diary items, and to associate accumulating set of notes with these tasks. Tasks and notes will each be single lines of text, these lines can be designated as excluding punctuation characters such as commas or colons if that simplifies the implementation.
+The objective is to allow the user to maintain a list of tasks or diary items, and to associate accumulating sets of notes with these tasks. Tasks and notes will each be single lines of text, these lines can be designated as excluding punctuation characters such as commas or colons if that simplifies the implementation.
 
 You can employ a simple text-based User Interface and store data in text files.
 
