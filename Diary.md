@@ -68,15 +68,40 @@ The user may add Memo items to any entry and list all the memos for any one item
 
 # Implementation
 
+## Data Store
+
+Each diary item must have a unique identifier, you can assume that this is a single user, singe machine, 
+command line driven system and so the seconds since epoch gives us a sufficiently unique id. 
+
+Any approach that would allow you to easily add memos and remove individual memos and also remove (or archive) 
+complete diary entries is sufficient.
+
+One of the learning points of the exercise is to deal with manipulating both individual text files 
+and also lines of text within a single file. 
+Hence we suggest keeping each diary entry in its own file and perhaps accumulating 
+the set of memos for each diary entry in the same file.
+ 
+## Program Structure
+
+Your application should be decomposed into functions, it is less clear whether it is beneficial to move those
+functions into separate sources. Use local variable declarations to get some isolation between parts of your application
+but remember that "local" does not give you JavaScript-style lexical scoping; child functions can change their parent's variables.
+
+## Usability
+
+Try to give your user guidance about what commands are valid at any given point and feedback when the system has acted on the commands.
+The screen shots above are minimalistic, you can do better.
+
 # Example Constructs
 
-Visit this [Reference Page][Diary Constructs] for examples of code snippets that could be relevant.
+Visit this [Reference Page](Diary%20Constructs) for examples of code snippets that could be relevant.
 
 # Starting Point
 
 In the zshExamples git project, checkout the branch **Diary**.
 
 Run the program and note that it does very little other than prompt for a Quit option and terminate.
+However this should give you a starting point for adding your own commands.
 
 
 
