@@ -69,12 +69,7 @@ expansion qualifiers in more detail
     print -l $mylist
 ```
 
-examine ex03
 
-```
-   spec="**/*"
-   print -l $~spec(.:P)  | xargs -I % wc -l % 
-```
 
 
 
