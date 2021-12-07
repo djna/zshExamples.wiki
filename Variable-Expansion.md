@@ -54,13 +54,17 @@ Note, not covering floating point here (declare fp variables before assignment)
 
 Then ex05
 
-##Arrays
+## Arrays
 
 ```
     X=( one two three)
+    print -l ${#X}
+    print -l ${X}
+    print -l ${X}
     Y=(two four)
     echo ${X:|Y}
     echo ${X:*Y}
     echo ${X:|Y} ${Y:|X} ${X:*Y}
     print -l $X $Y | sort | uniq
 ```
+
