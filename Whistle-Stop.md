@@ -1,7 +1,20 @@
 
 A "do it together" Whistle Stop tour of zsh.
 
-Permissions, parent/child variables
+* Variables, Environment, Processes, Functions
+* Pipelines and Redirections
+* Conditionals and Flow Control
+
+## Permissions, parent/child variables
+
+Show process id
+/bin/ps has setuid
+${$}
+$(ps -ef | grep $$)
+child process 
+env
+child separate scope
+
 ```
 print $$
    97  print ${$}
@@ -22,4 +35,14 @@ print $$
   114  history
 ```
 
+## Functions scope
+
+show function changes parent variable
+```
+  148  chmod u+x ./ex01-function
+  149  ./ex01-function
+```
+Then add local
+
+## fpath
 
