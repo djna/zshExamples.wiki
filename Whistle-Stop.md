@@ -2,9 +2,12 @@
 A "do it together" Whistle Stop tour of zsh.
 
 * Variables, Environment, Processes, Functions
-* Pipelines and Redirections
+* Command Line Utilities, Pipelines and Redirections
+* Globbing
+* Associative Arrays
 * Conditionals and Flow Control
 
+# Variables, Environment, Processes, Functions
 ## Permissions, parent/child variables
 
 Show process id
@@ -46,3 +49,6 @@ Then add local
 
 ## fpath
 
+# Files, Directories, Globbing 
+# Variable Substitution, Associative Arrays
+# Conditionals and Flow Control
