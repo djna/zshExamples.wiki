@@ -49,10 +49,6 @@ The user may add Memo items to any entry and list all the memos for any one item
 
 ```   
      Action ID: add 3
-         Memo for: Paint Front Door  (record created Mon  6 Dec 2021 16:37:03 GMT)
-         Memo Text: Sanded and filled
-
-     Action ID: add 3
          Memo for Paint Front Door  (record created Mon  6 Dec 2021 16:37:03 GMT)
          Memo Text: sanded and filled
 
