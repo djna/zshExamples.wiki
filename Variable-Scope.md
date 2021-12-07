@@ -67,7 +67,7 @@ expansion qualifiers in more detail
     echo **/*(.N:t)
     mylist=(**/*(.N:P))
     print -l $mylist
-``
+```
 
 examine ex03
 
