@@ -71,6 +71,11 @@ expansion qualifiers in more detail
 
 examine ex03
 
+```
+   spec="**/*"
+   print -l $~spec(.:P)  | xargs -I % wc -l % 
+```
+
 
 
 
