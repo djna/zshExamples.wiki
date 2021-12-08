@@ -11,7 +11,7 @@ env
 child separate scope
 
 ```
-print $$
+   print $$
    print ${$}
    ps -ef 
    ps -ef | grep $$
