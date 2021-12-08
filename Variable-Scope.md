@@ -12,30 +12,30 @@ child separate scope
 
 ```
 print $$
-   97  print ${$}
-   98  ps -ef 
-  101  ps -ef | grep $$
-  102  which ps
-  103  ls -l $(which ps)
-  104  zsh
-  105  ps -ef | grep $$
-  106  X=mystring
-  107  print $X
-  108  print ${X}
-  109  print ${X:u}
-  110  ls
-  111  zsh
-  112  history
-  113  print $X
-  114  history
+   print ${$}
+   ps -ef 
+   ps -ef | grep $$
+   which ps
+   ls -l $(which ps)
+   zsh
+   ps -ef | grep $$
+   X=mystring
+   print $X
+   print ${X}
+   print ${X:u}
+   ls
+   zsh
+   history
+   print $X
+   history
 ```
 
 ## Functions scope
 
 show function changes parent variable
 ```
-  148  chmod u+x ./ex01-function
-  149  ./ex01-function
+  chmod u+x ./ex01-function
+  ./ex01-function
 ```
 Then add local
 
@@ -44,14 +44,14 @@ Then add local
 Introduce arrays
 
 ```
-  506  myarray=(x y z)
-  507  print $#myarray
-  508  print $myarray[0]
-  509  print $myarray[1]
-  510  for i in $myarray\ndo\necho $i\ndone
-  511  print -l $myarray
-  512  print -l "$myarray"
-  513  print -l $@myarray
+  myarray=(x y z)
+  print $#myarray
+  print $myarray[0]
+  print $myarray[1]
+  for i in $myarray\ndo\necho $i\ndone
+  print -l $myarray
+  print -l "$myarray"
+  print -l $@myarray
 ```
 
 examine ex02, fpath array
