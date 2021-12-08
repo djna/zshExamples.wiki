@@ -57,7 +57,7 @@ Then ex05
 ## Arrays
 
 ```
-    X=( one two three)
+    X=( one two three four)
     print -l ${#X}
     print -l ${X}
     print -l ${X[1]}
@@ -68,6 +68,8 @@ Then ex05
     print ${X[(i)t*]}
     print ${X[(R)t*]}
     print ${X[(I)t*]}
+
+    print ${(o)X}
 
     Y=(two four)
     print -l ${Y}  
