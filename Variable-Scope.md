@@ -2,6 +2,7 @@
 
 ## Permissions, parent/child variables
 
+```
 Show process id
 /bin/ps has setuid
 ${$}
@@ -9,6 +10,7 @@ $(ps -ef | grep $$)
 child process 
 env
 child separate scope
+```
 
 ```
    print $$
